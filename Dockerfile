@@ -8,7 +8,7 @@ ENV RAG_EMBEDDING_ENGINE=openai
 ENV OPENAI_API_BASE_URL=https://omni-hub-api.vercel.app/v1
 
 # Đổi chuỗi này thành mã bí mật của riêng bạn
-ENV WEBUI_SECRET_KEY=omnihub-secret-2026-change-me
+ENV WEBUI_SECRET_KEY=178e90217c5b4848ad1a60750c880163
 
 ENV PORT=8080
 EXPOSE 8080
